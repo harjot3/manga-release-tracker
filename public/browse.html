@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Browse &middot; Manga Release Tracker</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <span class="wordmark">manga release tracker</span>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="/">Latest</a>
+          <a href="/browse.html" aria-current="page">Browse</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <h1>Browse the catalog</h1>
+      <p class="lede">Search the series we track by title, then follow the ones you read.</p>
+
+      <form id="search-form" class="search" role="search">
+        <label class="visually-hidden" for="search-input">Search series by title</label>
+        <input
+          id="search-input"
+          type="search"
+          name="q"
+          placeholder="Search by title&hellip;"
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </form>
+
+      <ul id="series-list" class="series-list">
+        <li><p class="empty">Loading&hellip;</p></li>
+      </ul>
+      <noscript>
+        <p class="empty">This page needs JavaScript to search the catalog.</p>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          Follow state is saved in this browser for now &mdash; it moves to your
+          account once sign-in is wired up.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/browse.js"></script>
+  </body>
+</html>

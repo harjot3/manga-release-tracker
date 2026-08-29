@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Latest releases &middot; Manga Release Tracker</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <span class="wordmark">manga release tracker</span>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="/" aria-current="page">Latest</a>
+          <a href="/browse.html">Browse</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <h1>Latest releases</h1>
+      <p class="lede">New chapters from the sources we poll, newest first.</p>
+
+      <div id="feed" class="feed">
+        <p class="empty">Loading&hellip;</p>
+      </div>
+      <noscript>
+        <p class="empty">This page needs JavaScript to show the feed.</p>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          We check MangaDex and friends on a schedule and collapse the same
+          chapter reported by different sources into one line. Follow a series
+          from the Browse page to get a note when it updates.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/releases.js"></script>
+  </body>
+</html>
