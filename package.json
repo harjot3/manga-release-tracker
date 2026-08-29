@@ -1,0 +1,20 @@
+{
+  "name": "manga-release-tracker",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Polls multiple manga sources, deduplicates new chapter releases, and notifies subscribed users.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.15",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  }
+}
